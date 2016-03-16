@@ -1,0 +1,4 @@
+- Garbage collection
+- rubyspec(on going)
+- rvm/(rbenv?) compatible
+- optimize Fixnum/symbol.
